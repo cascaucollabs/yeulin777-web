@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel 777 FEST</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff4df;--ink:#3b1a0c;--green:#1d9a4a;--sun:#ffc531;--fire:#f2442b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.5 Outfit,system-ui,sans-serif}
+[hidden]{display:none!important}
+h1,h2{font-family:"Bagel Fat One",sans-serif;font-weight:400;margin:0}
+.card{width:min(380px,100% - 32px);margin:60px auto;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink);padding:24px;display:grid;gap:12px}
+input,select,button{font:inherit;min-height:46px;border-radius:10px;border:2px solid var(--ink);padding:0 12px;background:#fff;color:var(--ink)}
+button{cursor:pointer;font-weight:800}
+.pri{background:var(--green);color:#fff}
+.msg{color:var(--fire);font-weight:700;margin:0}
+.wrap{width:min(1000px,100% - 24px);margin:20px auto}
+header{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+header img{height:50px}header button{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.pal{border:2px solid var(--ink);border-radius:12px;padding:8px;text-align:center;font:800 22px Outfit,sans-serif;background:var(--green);color:#fff}
+.pal[data-s=reservado]{background:var(--sun);color:var(--ink)}
+.pal[data-s=vendido]{background:#d9c9b3;color:#7a6650}
+.pal select{width:100%;margin-top:6px;min-height:40px;font-size:14px}
+.sum{font-weight:800;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div id="login" class="card" hidden>
+  <img src="img/logo-777.webp" alt="777 FEST" style="height:80px;justify-self:center">
+  <h2 style="text-align:center">Panel 777 FEST</h2>
+  <input id="em" type="email" placeholder="Correo" autocomplete="email">
+  <input id="pw" type="password" placeholder="Contraseña" autocomplete="current-password">
+  <button class="pri" id="go">Entrar</button>
+  <button id="signup">Crear mi acceso (primera vez)</button>
+  <p class="msg" id="lmsg"></p>
+</div>
+<div class="wrap" id="app" hidden>
+  <header><img src="img/logo-777.webp" alt=""><h1>Palcos</h1><button id="out">Salir</button></header>
+  <p class="sum" id="sum"></p>
+  <div class="grid" id="pal"></div>
+  <p>Cada cambio se ve al instante en la web pública.</p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script>
+const sb=supabase.createClient(window.FEST.url,window.FEST.key);
+const $=id=>document.getElementById(id);let palcos=[];
+async function start(){
+  const {data:{session}}=await sb.auth.getSession();
+  if(!session){$('login').hidden=false;$('app').hidden=true;return}
+  const {data:adm}=await sb.from('fest777_admins').select('email');
+  if(!adm||!adm.length){$('login').hidden=false;$('app').hidden=true;$('lmsg').textContent='Tu correo no tiene permiso de administrador todavía.';await sb.auth.signOut();return}
+  $('login').hidden=true;$('app').hidden=false;load();
+}
+$('go').onclick=async()=>{$('lmsg').textContent='';const {error}=await sb.auth.signInWithPassword({email:$('em').value.trim(),password:$('pw').value});if(error){$('lmsg').textContent=error.message.includes('confirm')?'Confirma primero tu correo con el enlace que te llegó.':'Correo o contraseña incorrectos.';return}start()};
+$('signup').onclick=async()=>{const {error}=await sb.auth.signUp({email:$('em').value.trim(),password:$('pw').value});$('lmsg').textContent=error?error.message:'Revisa tu correo y confirma el enlace. Luego vuelve aquí y pulsa Entrar.'};
+$('out').onclick=async()=>{await sb.auth.signOut();start()};
+async function load(){const {data}=await sb.from('fest777_palcos').select('*').order('numero');palcos=data||[];draw()}
+function draw(){
+  const c=e=>palcos.filter(p=>p.estado===e).length;
+  $('sum').textContent=`${c('libre')} libres · ${c('reservado')} apartados · ${c('vendido')} vendidos`;
+  $('pal').innerHTML=palcos.map(p=>`<div class="pal" data-s="${p.estado}">${p.numero}<select data-n="${p.numero}" aria-label="Estado del palco ${p.numero}">${['libre','reservado','vendido'].map(o=>`<option value="${o}"${o===p.estado?' selected':''}>${o==='reservado'?'apartado':o}</option>`).join('')}</select></div>`).join('');
+}
+$('pal').onchange=async e=>{const s=e.target.closest('select');if(!s)return;const {error}=await sb.from('fest777_palcos').update({estado:s.value,updated_at:new Date().toISOString()}).eq('numero',+s.dataset.n);if(error)alert('No se pudo guardar: '+error.message);load()};
+sb.channel('adm777').on('postgres_changes',{event:'UPDATE',schema:'public',table:'fest777_palcos'},()=>load()).subscribe();
+start();
+</script>
+</body>
+</html>

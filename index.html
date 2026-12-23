@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>777 FEST · Yeulin 777 · Sáb 9 de enero · San Andrés Islas</title>
+<meta name="claude:search" content="Web del 777 FEST, festival de música urbana de una noche en San Andrés Islas. Muestra el line-up, los precios de entrada general y palcos, un plano interactivo de 30 palcos con su disponibilidad, los puntos de venta y la información del lugar. Estilo de flyer tatuaje en naranja, rosa y amarillo con bordes gruesos tipo sticker.">
+<meta name="description" content="777 FEST con Yeulin 777, Andy Alaska, Lil Silvio y más. Sábado 9 de enero en el Centro de Eventos Portofino Caribe WTF, San Andrés Islas. Entradas, palcos en vivo y puntos de venta.">
+<meta property="og:title" content="777 FEST · Yeulin 777 · San Andrés Islas">
+<meta property="og:description" content="Sábado 9 de enero · Portofino Caribe WTF. General $40K · Palcos $2.000.000. Mira los palcos libres en vivo.">
+<meta property="og:image" content="https://yeulin777.com/img/og.jpg">
+<meta property="og:url" content="https://yeulin777.com/">
+<link rel="canonical" href="https://yeulin777.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ff5a2a">
+<link rel="icon" href="img/logo-777.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff4df;--paper2:#ffe9c2;--ink:#3b1a0c;--fire:#f2442b;--orange:#ff8a1f;--sun:#ffc531;--pink:#ff3d7f;--green:#1d9a4a;--sea:#2bb3e8;--mute:#7a4a33;
+--r:22px;--sh:6px 6px 0 var(--ink)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip;margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.55 Outfit,system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Bagel Fat One",system-ui,sans-serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(38px,6vw,64px)}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;border:3px solid var(--ink);background:var(--sun);color:var(--ink);font:800 16px Outfit,sans-serif;text-decoration:none;box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.fire{background:var(--fire);color:#fff}
+.btn.green{background:var(--green);color:#fff}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.sticker{background:#fff;border:3px solid var(--ink);border-radius:var(--r);box-shadow:var(--sh)}
+.tag{display:inline-block;font:800 13px Outfit,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--sun);padding:6px 12px;border-radius:8px}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+
+/* barra */
+nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:70px}
+nav .logo img{height:52px;width:auto}
+nav .links{display:flex;gap:4px;margin-left:auto}
+nav .links a{text-decoration:none;font-weight:800;padding:8px 12px;border-radius:10px}
+nav .links a:hover{background:var(--sun)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:880px){nav .links{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+ radial-gradient(60% 70% at 85% 10%,rgba(255,61,127,.55),transparent 70%),
+ radial-gradient(70% 60% at 0% 0%,rgba(255,197,49,.65),transparent 70%),
+ linear-gradient(180deg,#ff6a2f 0%,#ff8a1f 45%,#ffc531 100%);border-bottom:3px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center;padding:46px 0 60px}
+.hero .brand img{width:min(360px,80%);filter:drop-shadow(6px 8px 0 rgba(59,26,12,.35));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.when{font-family:"Bagel Fat One",sans-serif;font-size:clamp(34px,5.2vw,58px);color:#fff;-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink);margin:10px 0 2px}
+.when b{color:var(--sun)}
+.where{font-weight:800;font-size:19px;color:var(--ink)}
+.where span{display:block;font-weight:700;font-size:16px;opacity:.85}
+.reels{display:flex;gap:10px;margin:22px 0 24px}
+.reel{background:var(--paper);border:3px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);width:78px;text-align:center;padding:8px 0 6px;overflow:hidden}
+.reel b{display:block;font-family:"Bagel Fat One",sans-serif;font-size:36px;line-height:1.05;color:var(--fire)}
+.reel small{font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.reel b.tick{animation:spin .35s ease-out}
+@keyframes spin{from{transform:translateY(-60%);opacity:.2}to{transform:none;opacity:1}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .pic{position:relative;width:min(540px,100%);justify-self:center}
+.hero .pic .frame{transform:rotate(2.5deg);padding:10px;background:var(--paper)}
+.hero .pic .frame img{border-radius:14px;border:3px solid var(--ink)}
+.hero .pic .badge{position:absolute;left:-14px;bottom:-16px;transform:rotate(-6deg);background:var(--green);color:#fff;font-family:"Bagel Fat One",sans-serif;font-size:22px;padding:10px 18px;border:3px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink)}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:26px}.hero .brand img{margin:auto}.reels,.ctas{justify-content:center}.reel{width:70px}.hero .pic{width:min(320px,86%)}}
+
+/* marquesina */
+.tape{background:var(--ink);color:var(--sun);overflow:hidden;border-bottom:3px solid var(--ink);transform:rotate(-1deg);margin:-6px -10px 0;position:relative;z-index:2}
+.tape div{display:flex;gap:34px;white-space:nowrap;padding:12px 0;animation:tape 32s linear infinite;font-family:"Bagel Fat One",sans-serif;font-size:22px;width:max-content}
+.tape span::after{content:"✦";margin-left:34px;color:var(--pink)}
+@keyframes tape{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape div,.hero .brand img{animation:none}}
+
+section{padding:80px 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.head p{margin:8px 0 0;max-width:58ch;color:var(--mute)}
+
+/* entradas */
+#entradas{background:var(--paper)}
+.tickets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.ticket{position:relative;padding:28px 28px 26px;display:grid;gap:6px}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:30px;height:30px;border-radius:50%;background:var(--paper);border:3px solid var(--ink);transform:translateY(-50%)}
+.ticket::before{left:-17px;clip-path:inset(0 0 0 50%)}.ticket::after{right:-17px;clip-path:inset(0 50% 0 0)}
+.ticket.gen{background:var(--sea)}.ticket.pal{background:var(--pink);color:#fff}
+.ticket h3{font-size:30px}
+.ticket .price{font-family:"Bagel Fat One",sans-serif;font-size:clamp(44px,6vw,66px);line-height:1;-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;color:#fff;text-shadow:3px 3px 0 var(--ink)}
+.ticket.pal .price{color:var(--sun)}
+.ticket p{margin:0;font-weight:700}
+.ticket .btn{justify-self:start;margin-top:12px}
+.stage{margin-bottom:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:800}
+@media(max-width:760px){.tickets{grid-template-columns:minmax(0,1fr)}}
+
+/* palcos */
+#palcos{background:linear-gradient(180deg,#ffd76a,#ffb347);border-block:3px solid var(--ink)}
+.venue{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:28px;align-items:start}
+.map{background:var(--paper);border:3px solid var(--ink);border-radius:18px;box-shadow:var(--sh);padding:clamp(12px,2.4vw,26px);display:grid;grid-template-columns:52px minmax(0,1fr) 70px;grid-template-rows:auto auto auto;gap:14px 16px}
+.lab{border:3px solid var(--ink);border-radius:8px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;display:grid;place-items:center;text-align:center}
+.lab.camerino{grid-row:1/4;background:var(--green);color:#fff;writing-mode:vertical-rl;transform:rotate(180deg);padding:10px 0}
+.lab.escenario{grid-column:2;grid-row:1;justify-self:center;background:var(--ink);color:#fff;padding:10px 26px;font-size:16px}
+.lab.barra{grid-column:3;grid-row:1;background:#fff;color:var(--ink);border-color:var(--green);border-width:4px;padding:8px}
+.lab.barra.v{grid-column:3;grid-row:2;writing-mode:vertical-rl;padding:16px 6px}
+.lab.general{grid-column:2;grid-row:3;background:var(--sun);font-family:"Bagel Fat One",sans-serif;font-weight:400;font-size:clamp(22px,3.6vw,36px);letter-spacing:.03em;min-height:110px}
+.boxes{grid-column:2;grid-row:2;display:grid;gap:6px;justify-items:center}
+.row{display:flex;gap:6px;justify-content:center}
+.box{width:clamp(30px,5.2vw,48px);aspect-ratio:1;border:2px solid var(--ink);border-radius:6px;background:var(--green);color:#fff;font:800 clamp(13px,1.9vw,18px) Outfit,sans-serif;cursor:pointer;padding:0;position:relative;transition:transform .12s}
+.box:hover{transform:translateY(-3px) rotate(-3deg)}
+.box[data-s=reservado]{background:repeating-linear-gradient(45deg,var(--sun) 0 5px,#ffe08a 5px 10px);color:var(--ink)}
+.box[data-s=vendido]{background:#d9c9b3;color:#a08a72;cursor:not-allowed}
+.box[data-s=vendido]::after{content:"✕";position:absolute;inset:0;display:grid;place-items:center;font-size:24px;color:var(--fire)}
+.box[data-s=vendido] span{visibility:hidden}
+.box.sel{outline:4px solid var(--fire);outline-offset:2px;transform:scale(1.1)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-weight:700;font-size:15px}
+.legend i{display:inline-block;width:16px;height:16px;border:2px solid var(--ink);border-radius:4px;vertical-align:-3px;margin-right:6px}
+.side{display:grid;gap:16px}
+.count{padding:20px;background:var(--paper)}
+.count b{font-family:"Bagel Fat One",sans-serif;font-size:52px;line-height:1;color:var(--green)}
+.count .bar{height:14px;border:2px solid var(--ink);border-radius:9px;background:#fff;overflow:hidden;margin-top:10px}
+.count .bar i{display:block;height:100%;background:var(--green);transition:width .6s}
+.detail{padding:22px;background:#fff}
+.detail h3{font-size:28px;color:var(--fire)}
+.detail p{margin:8px 0 14px}
+.detail .btn{width:100%}
+.live{font-weight:700;font-size:14px;margin-top:10px}
+@media(max-width:900px){.venue{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:34px minmax(0,1fr) 44px;gap:10px}.lab.escenario{font-size:13px;padding:8px 14px}.lab.barra{font-size:11px}}
+@media(max-width:600px){.map{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.lab.camerino{grid-column:1;grid-row:4;writing-mode:horizontal-tb;transform:none;padding:6px 10px}
+.lab.escenario{grid-column:1;grid-row:1}.lab.barra{grid-column:2;grid-row:1}
+.boxes{grid-column:1/3;grid-row:2}.lab.barra.v{grid-column:2;grid-row:4;writing-mode:horizontal-tb;padding:6px 10px}
+.lab.general{grid-column:1/3;grid-row:3;min-height:80px}
+.row{gap:5px}.boxes{gap:5px}.box{width:clamp(28px,calc((100vw - 112px)/9 - 5px),48px);font-size:13px}}
+
+/* line-up */
+#lineup{background:var(--paper)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.art{padding:18px 16px;display:grid;gap:4px;transition:transform .15s}
+.art:nth-child(4n+1){background:var(--sun)}.art:nth-child(4n+2){background:#fff}.art:nth-child(4n+3){background:var(--sea)}.art:nth-child(4n){background:#ffd2e1}
+.art:hover{transform:rotate(-2deg) translateY(-3px)}
+.art .n{font-weight:800;font-size:13px;opacity:.7}
+.art h3{font-size:24px}
+.art.head1{grid-column:span 2;background:var(--fire)!important;color:#fff}
+.art.head1 h3{font-size:clamp(36px,5vw,52px)}
+.openset{margin-top:26px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--green);color:#fff}
+.openset b{font-family:"Bagel Fat One",sans-serif;font-weight:400;font-size:22px;margin-right:6px}
+.openset span{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:800}
+@media(max-width:520px){.art.head1{grid-column:auto}}
+
+/* puntos de venta */
+#venta{background:linear-gradient(180deg,#bfe9ff 0%,#2bb3e8 100%);border-block:3px solid var(--ink);position:relative}
+#venta h2{color:#fff;-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink)}
+.pdv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pv{padding:22px;background:var(--paper);display:grid;gap:6px;align-content:start}
+.pv h3{font-size:26px}
+.pv p{margin:0;color:var(--mute);font-weight:700}
+.pv a{font-weight:800;margin-top:8px}
+.domi{margin-top:24px;padding:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#fff}
+.domi b{font-family:"Bagel Fat One",sans-serif;font-weight:400;font-size:clamp(26px,4vw,40px)}
+@media(max-width:820px){.pdv{grid-template-columns:minmax(0,1fr)}}
+
+/* flyers */
+#flyers{background:var(--paper)}
+.fly{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fly a{display:block;border:3px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:var(--sh);transition:transform .15s}
+.fly a:nth-child(2){transform:rotate(1.5deg)}.fly a:hover{transform:rotate(-1.5deg) scale(1.02)}
+@media(max-width:760px){.fly{grid-template-columns:repeat(3,minmax(70%,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 6px 14px}.fly a{scroll-snap-align:center}}
+
+/* info */
+#info{background:var(--paper2);border-top:3px solid var(--ink)}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.info .sticker{padding:22px;background:#fff}
+.info h3{font-size:24px;color:var(--fire);margin-bottom:8px}
+.info p,.info ul{margin:0}
+.info ul{padding-left:18px}
+.info .btn{margin-top:14px}
+.info .wide{grid-column:1/-1}
+@media(max-width:820px){.info{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--ink);color:var(--paper);padding:40px 0 90px;text-align:center}
+footer .sp{background:#f6c9a5;border-radius:16px;padding:10px;margin:0 auto 22px;max-width:900px}
+footer a{color:var(--sun);font-weight:800}
+footer small{display:block;margin-top:14px;opacity:.7}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media(max-width:880px){.fab{display:inline-flex}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top" aria-label="777 FEST, inicio"><img src="img/logo-777.webp" alt="777 FEST" width="51" height="52"></a>
+  <div class="links"><a href="#entradas">Entradas</a><a href="#palcos">Palcos</a><a href="#lineup">Line-up</a><a href="#venta">Puntos de venta</a><a href="#info">Info</a></div>
+  <a class="btn fire" href="https://wa.me/573503287757?text=Hola%2C%20quiero%20reservar%20un%20palco%20para%20el%20777%20FEST" target="_blank" rel="noopener">Reservar palco</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="brand"><img src="img/logo-777.webp" alt="777 FEST" width="601" height="618"></div>
+    <h1 class="when">SÁB · <b>09</b> · ENERO</h1>
+    <div class="where">San Andrés Islas<span>Centro de Eventos Portofino Caribe WTF</span></div>
+    <div class="reels" id="reels" aria-label="Cuenta atrás para el 777 FEST">
+      <div class="reel"><b id="cd-d">–</b><small>días</small></div>
+      <div class="reel"><b id="cd-h">–</b><small>horas</small></div>
+      <div class="reel"><b id="cd-m">–</b><small>min</small></div>
+      <div class="reel"><b id="cd-s">–</b><small>seg</small></div>
+    </div>
+    <div class="ctas">
+      <a class="btn" href="#entradas">Comprar entrada</a>
+      <a class="btn green" href="#palcos">Ver palcos libres</a>
+    </div>
+  </div>
+  <div class="pic">
+    <div class="frame sticker"><img src="img/artistas.webp" alt="Yeulin 777, Andy Alaska, Lil Silvio, Keiram, Zambo y el resto del line-up del 777 FEST" width="1400" height="941"></div>
+    <div class="badge">Yeulin 777 &amp; friends</div>
+  </div>
+</div></header>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<section id="entradas"><div class="wrap">
+  <div class="head"><div><span class="tag" id="etapa-tag">Primera etapa · hasta el 01 de enero</span><h2 style="margin-top:12px">Entradas</h2><p id="etapa-txt">Precios de primera etapa, válidos hasta el 1 de enero. Compra en los puntos de venta autorizados o pídela a domicilio.</p></div></div>
+  <div class="tickets">
+    <div class="ticket gen sticker">
+      <h3>General</h3>
+      <div class="price">$40K</div>
+      <p>Acceso a la zona general.</p>
+      <a class="btn" href="https://wa.me/573158031438?text=Hola%2C%20quiero%20comprar%20entradas%20generales%20para%20el%20777%20FEST%20a%20domicilio" target="_blank" rel="noopener">Pedir a domicilio</a>
+    </div>
+    <div class="ticket pal sticker">
+      <h3>Palco</h3>
+      <div class="price">$2.000.000</div>
+      <p>Incluye 10 personas + botella de licor nacional.</p>
+      <a class="btn" href="#palcos">Elegir mi palco</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="palcos"><div class="wrap">
+  <div class="head">
+    <div><h2>Palcos en vivo</h2><p>Hay 30 palcos frente al escenario. Toca uno libre para reservarlo; el plano se actualiza solo cuando se aparta o se vende.</p></div>
+  </div>
+  <div class="venue">
+    <div>
+      <div class="map" role="group" aria-label="Plano del Centro de Eventos Portofino Caribe WTF">
+        <div class="lab camerino">Camerino</div>
+        <div class="lab escenario">Escenario</div>
+        <div class="lab barra">Barra</div>
+        <div class="boxes" id="boxes"></div>
+        <div class="lab barra v">Barra</div>
+        <div class="lab general">ZONA GENERAL</div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--green)"></i>Libre</span>
+        <span><i style="background:repeating-linear-gradient(45deg,var(--sun) 0 4px,#ffe08a 4px 8px)"></i>Apartado</span>
+        <span><i style="background:#d9c9b3"></i>Vendido</span>
+      </div>
+      <p class="live" id="live">Conectando con la taquilla…</p>
+    </div>
+    <div class="side">
+      <div class="count sticker"><b id="free">30</b> <span style="font-weight:800">de 30 palcos libres</span><div class="bar"><i id="freebar" style="width:100%"></i></div></div>
+      <div class="detail sticker" id="detail"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="lineup"><div class="wrap">
+  <div class="head"><div><h2>Line-up</h2><p>Una sola noche, diez artistas y open set de la isla.</p></div></div>
+  <div class="cards" id="cards"></div>
+  <div class="openset sticker"><b>Open set:</b><span>DJ C4</span><span>Sammy Proo</span><span>Wilber Sai</span><span>Maicol Teacher</span></div>
+</div></section>
+
+<section id="venta"><div class="wrap">
+  <div class="head"><div><h2>Puntos de venta</h2><p style="color:var(--ink)">Solo en puntos autorizados. Compra aquí o pide tu entrada a domicilio.</p></div></div>
+  <div class="pdv">
+    <div class="pv sticker"><h3>The Mana</h3><p>USA Shop · Frente a la Nueva EPS</p><a href="https://www.google.com/maps/search/?api=1&query=The+Mana+USA+Shop+San+Andr%C3%A9s" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div class="pv sticker"><h3>Theran &amp; Co</h3><p>Burger Joint · Al lado del Hotel Hernando Henry</p><a href="https://www.google.com/maps/search/?api=1&query=Theran+%26+Co+San+Andr%C3%A9s" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div class="pv sticker"><h3>Servientrega</h3><p>Frente a la iglesia Sagrada Familia</p><a href="https://www.google.com/maps/search/?api=1&query=Servientrega+Iglesia+Sagrada+Familia+San+Andr%C3%A9s" target="_blank" rel="noopener">Cómo llegar →</a></div>
+  </div>
+  <div class="domi sticker">
+    <div><span class="tag" style="background:var(--pink);color:#fff">Domicilios</span><br><b>+57 315 803 1438</b></div>
+    <a class="btn green" href="https://wa.me/573158031438?text=Hola%2C%20quiero%20mi%20entrada%20del%20777%20FEST%20a%20domicilio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm4.52 13.99c-.21.58-1.2 1.11-1.68 1.18-.79.12-1.41.06-2.98-.62-2.48-1.07-4.11-3.57-4.23-3.74-.12-.16-1.01-1.34-1.01-2.56 0-1.22.64-1.82.87-2.07a.92.92 0 0 1 .66-.31h.48c.15.01.36-.05.56.43.2.5.7 1.72.76 1.84.06.12.1.26.02.43-.47.95-.97.92-.72 1.36a6.74 6.74 0 0 0 3.37 2.94c.25.13.4.11.54-.06.14-.16.62-.72.78-.97.17-.25.33-.21.56-.13.22.09 1.44.69 1.69.81.25.12.41.18.47.29.07.1.07.6-.14 1.18Z"/></svg>Pedir por WhatsApp</a>
+  </div>
+</div></section>
+
+<section id="flyers"><div class="wrap">
+  <div class="head"><div><h2>Flyers</h2><p>Descárgalos y compártelos.</p></div></div>
+  <div class="fly">
+    <a href="img/flyer-lineup.webp" target="_blank" rel="noopener"><img src="img/flyer-lineup.webp" alt="Flyer del line-up del 777 FEST" loading="lazy" width="900" height="1200"></a>
+    <a href="img/flyer-palcos.webp" target="_blank" rel="noopener"><img src="img/flyer-palcos.webp" alt="Flyer con el mapa de palcos y precios" loading="lazy" width="900" height="1200"></a>
+    <a href="img/flyer-ventas.webp" target="_blank" rel="noopener"><img src="img/flyer-ventas.webp" alt="Flyer con los puntos de venta autorizados" loading="lazy" width="900" height="1200"></a>
+  </div>
+</div></section>
+
+<section id="info"><div class="wrap">
+  <div class="head"><div><h2>Info</h2></div></div>
+  <div class="info">
+    <div class="sticker"><h3>Lugar</h3><p>Centro de Eventos Portofino Caribe WTF<br>San Andrés Islas</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Portofino+Caribe+San+Andr%C3%A9s+Islas" target="_blank" rel="noopener">Abrir en Maps</a></div>
+    <div class="sticker"><h3>Fecha</h3><p>Sábado 9 de enero de 2027.<br>Hora de apertura por confirmar.</p></div>
+    <div class="sticker"><h3>Información</h3><p>WhatsApp 350 328 7757</p><a class="btn green" href="https://wa.me/573503287757?text=Hola%2C%20quiero%20info%20del%20777%20FEST" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+    <div class="sticker wide"><h3>Normas</h3><ul><li>Solo mayores de 18 años, con documento.</li><li>Los palcos se confirman con el pago completo.</li><li>Compra solo en puntos de venta autorizados o por los WhatsApp de esta página.</li></ul></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="sp"><img src="img/sponsors.webp" alt="Patrocinadores: H&amp;U Entertainment, Afrojam, Aguardiente Antioqueño, Real, Cerveza Águila, Corona Extra, Jordan de Produce y 222444" width="1390" height="126" loading="lazy"></div>
+  <p><a href="https://www.instagram.com/yeulin777oficial/" target="_blank" rel="noopener">@yeulin777oficial</a></p>
+  <small>777 FEST · San Andrés Islas · 2027</small>
+</div></footer>
+
+<a class="btn fire fab" href="#palcos">Palcos libres</a>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const WA='573503287757',PRICE=2000000,N=30;
+const fmt=n=>'$'+n.toLocaleString('es-CO');
+// cuenta atrás (sábado 9 de enero de 2027, 9:00 p. m. hora de Colombia, provisional)
+const T0=new Date('2027-01-09T21:00:00-05:00').getTime();
+const pad=n=>String(n).padStart(2,'0');let last={};
+function tick(){
+  let s=Math.max(0,Math.floor((T0-Date.now())/1000));
+  const v={'cd-d':Math.floor(s/86400),'cd-h':pad(Math.floor(s%86400/3600)),'cd-m':pad(Math.floor(s%3600/60)),'cd-s':pad(s%60)};
+  for(const k in v){if(last[k]!==v[k]){const b=$(k);b.textContent=v[k];b.classList.remove('tick');void b.offsetWidth;b.classList.add('tick');last[k]=v[k]}}
+}
+tick();setInterval(tick,1000);
+// etapa de precios
+if(Date.now()>new Date('2027-01-02T00:00:00-05:00').getTime()){
+  $('etapa-tag').textContent='Primera etapa terminada';
+  $('etapa-txt').textContent='La primera etapa terminó el 1 de enero. Escríbenos por WhatsApp para conocer el precio actual.';
+}
+// marquesina
+const ARTS=['Yeulin 777','Andy Alaska','Lil Silvio','Keiram','VIP Music','You Sandoval','Danner Music','Zambo','Daner Dan Dan','Jackobert'];
+const t=ARTS.map(a=>`<span>${a}</span>`).join('');$('tape').innerHTML=t+t;
+$('cards').innerHTML=ARTS.map((a,i)=>`<div class="art sticker${i===0?' head1':''}"><span class="n">${i===0?'Headliner':'#'+String(i+1).padStart(2,'0')}</span><h3>${a}</h3></div>`).join('');
+// plano de palcos (filas de 7, 7, 7 y 9 como en el flyer)
+const ROWS=[[1,7],[8,14],[15,21],[22,30]];
+const state=Array(N).fill('libre');let sel=null;
+const EST={libre:'libre',reservado:'apartado',vendido:'vendido'};
+const INTRO='<h3>Elige tu palco</h3><p>Toca cualquier número verde del plano. Cada palco cuesta '+fmt(PRICE)+' e incluye 10 personas + botella de licor nacional.</p>';
+function render(){
+  $('boxes').innerHTML=ROWS.map(([a,b])=>'<div class="row">'+Array.from({length:b-a+1},(_,k)=>{const n=a+k,s=state[n-1];return `<button class="box${sel===n?' sel':''}" data-n="${n}" data-s="${s}" aria-label="Palco ${n}, ${EST[s]}"${s==='vendido'?' aria-disabled="true"':''}><span>${n}</span></button>`}).join('')+'</div>').join('');
+  const l=state.filter(s=>s==='libre').length;$('free').textContent=l;$('freebar').style.width=(l/N*100)+'%';
+}
+function detail(){
+  if(!sel){$('detail').innerHTML=INTRO;return}
+  const s=state[sel-1];
+  const txt=encodeURIComponent(`Hola, quiero reservar el palco #${sel} para el 777 FEST (sábado 9 de enero, San Andrés).`);
+  $('detail').innerHTML=`<h3>Palco ${sel}</h3><p>Sábado 9 de enero · ${fmt(PRICE)}<br>10 personas + botella de licor nacional.</p>`+
+   (s==='libre'?`<a class="btn green" href="https://wa.me/${WA}?text=${txt}" target="_blank" rel="noopener">Reservar por WhatsApp</a>`:`<p><b>${s==='vendido'?'Este palco ya está vendido.':'Este palco está apartado. Si se libera, aparecerá en verde.'}</b></p>`);
+}
+$('boxes').addEventListener('click',e=>{const b=e.target.closest('.box');if(!b)return;const n=+b.dataset.n;if(state[n-1]==='vendido')return;sel=n;render();detail()});
+render();detail();
+try{
+  const sb=supabase.createClient(window.FEST.url,window.FEST.key);
+  const apply=r=>{if(r&&r.numero>=1&&r.numero<=N)state[r.numero-1]=r.estado};
+  sb.from('fest777_palcos').select('numero,estado').then(({data,error})=>{
+    if(error){$('live').textContent='No pudimos cargar los palcos. Recarga la página.';return}
+    data.forEach(apply);render();detail();$('live').textContent='● En vivo: el plano se actualiza solo.';
+  });
+  sb.channel('p777').on('postgres_changes',{event:'UPDATE',schema:'public',table:'fest777_palcos'},p=>{apply(p.new);render();detail()}).subscribe();
+}catch(e){$('live').textContent='No pudimos conectar con la taquilla. Escríbenos por WhatsApp.'}
+}
+</script>
+</body>
+</html>
